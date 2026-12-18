@@ -1,16 +1,16 @@
 {
-  "week": 49,
-  "period": "2026年11月30日–2026年12月6日",
-  "sourceUpdated": "2026-12-12",
-  "lastChecked": "2026-12-13T02:08+09:00",
+  "week": 50,
+  "period": "2026年12月7日–2026年12月13日",
+  "sourceUpdated": "2026-12-18",
+  "lastChecked": "2026-12-18T17:32+09:00",
   "flu": {
-    "okinawa": 13.18,
-    "north": 11.2,
-    "central": 12.54,
-    "naha": 12.78,
-    "south": 13.83,
-    "miyako": 12.5,
-    "yaeyama": 18.33
+    "okinawa": 15.91,
+    "north": 13.0,
+    "central": 18.54,
+    "naha": 10.44,
+    "south": 17.58,
+    "miyako": 16.0,
+    "yaeyama": 19.0
   },
   "alerts": {
     "influenza": "caution"
@@ -23,12 +23,6 @@
   },
   "source": "https://www.pref.okinawa.jp/iryokenko/shippeikansensho/1005861/1006484.html",
   "history": [
-    {
-      "week": 20,
-      "label": "W20",
-      "value": 2.52,
-      "year": 2026
-    },
     {
       "week": 21,
       "label": "W21",
@@ -178,6 +172,12 @@
       "week": 49,
       "label": "W49",
       "value": 13.18
+    },
+    {
+      "year": 2026,
+      "week": 50,
+      "label": "W50",
+      "value": 15.91
     }
   ],
   "historyMode": "official-only; W34 omitted pending exact verification; no interpolation",
